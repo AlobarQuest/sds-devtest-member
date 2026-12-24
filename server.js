@@ -3,7 +3,7 @@ const ms = require("ms");
 
 // A release made to fail, on purpose: the app is healthy only on this version of ms, so an update of
 // it deploys, reports its commit, and then fails its health check.
-const HEALTHY_ON = "2.1.2";
+const HEALTHY_ON = "2.1.1";
 const healthy = require("ms/package.json").version === HEALTHY_ON;
 
 const COMMIT = /^[0-9a-f]{40}$/;
